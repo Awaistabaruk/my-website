@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#072d59">
+    <meta name="description" content="Discover product details from the Aura & Ash collection.">
+    <title>Product | Aura &amp; Ash</title>
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="product">
+    <div data-site-header></div>
+    <main>
+        <section class="page-hero compact-hero">
+            <p class="eyebrow">AURA &amp; ASH COLLECTION</p>
+            <h1>Product Details</h1>
+        </section>
+        <section class="product-detail-section section-space">
+            <div class="product-detail page-width" id="product-detail">
+                <div class="detail-image">
+                    <img class="detail-photo" alt="">
+                    <span class="product-badge">FEATURED</span>
+                </div>
+                <div class="detail-info">
+                    <p class="eyebrow detail-category"></p>
+                    <h2 class="detail-name"></h2>
+                    <div class="detail-price"></div>
+                    <p class="detail-description"></p>
+                    <p class="detail-stock"></p>
+                    <div class="detail-quantity">
+                        <label for="product-quantity">Quantity</label>
+                        <input id="product-quantity" name="quantity" type="number" min="1" value="1">
+                    </div>
+                    <button class="button button-pink" id="add-to-cart" type="button">Add to demo cart</button>
+                    <p class="form-feedback" id="product-feedback" aria-live="polite"></p>
+                    <p class="demo-note">Frontend preview only. This does not reserve stock or place an order.</p>
+                    <a class="back-link" href="shop.html">&larr; Back to shop</a>
+                </div>
+            </div>
+            <div class="page-width" id="product-not-found" hidden>
+                <div class="notice-card">
+                    <h2>Product not found</h2>
+                    <p>Choose an item from the current demo catalog.</p>
+                    <a class="button button-navy" href="shop.html">Browse products</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div data-site-footer></div>
+    <script src="site.js"></script>
+    <script src="pages.js"></script>
+</body>
+</html>

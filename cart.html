@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#072d59">
+    <meta name="description" content="Review the items in your Aura & Ash frontend demo cart.">
+    <title>Shopping Bag | Aura &amp; Ash</title>
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cart">
+    <div data-site-header></div>
+    <main>
+        <section class="page-hero compact-hero">
+            <p class="eyebrow">YOUR AURA &amp; ASH PICKS</p>
+            <h1>Shopping Bag</h1>
+            <p>Items here are stored only in this browser for the demo.</p>
+        </section>
+        <section class="cart-section section-space">
+            <div class="page-width">
+                <div class="demo-banner">Demo cart only — it is not connected to a server and does not reserve stock.</div>
+                <div id="cart-empty" class="notice-card" hidden>
+                    <h2>Your bag is waiting</h2>
+                    <p>Explore the collection and add something you love.</p>
+                    <a class="button button-navy" href="shop.html">Continue shopping</a>
+                </div>
+                <div id="cart-contents" hidden>
+                    <div class="cart-list" id="cart-items"></div>
+                    <div class="cart-summary">
+                        <p><span>Demo subtotal</span><strong id="cart-subtotal">Rs. 0</strong></p>
+                        <p class="demo-note">Delivery and final totals are only estimated on the checkout preview.</p>
+                        <div class="cart-summary-actions">
+                            <a class="button button-outline-navy" href="shop.html">Continue shopping</a>
+                            <a class="button button-pink" href="checkout.html">Continue to demo checkout</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div data-site-footer></div>
+    <script src="site.js"></script>
+    <script src="pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#072d59">
+    <meta name="description" content="Preview the Aura & Ash guest checkout layout.">
+    <title>Checkout Preview | Aura &amp; Ash</title>
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="checkout">
+    <div data-site-header></div>
+    <main>
+        <section class="page-hero compact-hero">
+            <p class="eyebrow">GUEST CHECKOUT PREVIEW</p>
+            <h1>Checkout</h1>
+            <p>No account is required for the planned store checkout.</p>
+        </section>
+        <section class="checkout-section section-space">
+            <div class="page-width">
+                <div class="demo-banner">Frontend demo only — submitting this form will not create an order, send email, or process payment.</div>
+                <div class="checkout-layout">
+                    <form id="checkout-form" class="form-card">
+                        <h2>Delivery details</h2>
+                        <div class="form-grid">
+                            <label>Full name<input name="customer_name" type="text" autocomplete="name" required></label>
+                            <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+                            <label class="form-wide">Email<input name="email" type="email" autocomplete="email" required></label>
+                            <label class="form-wide">Delivery address<textarea name="address" rows="3" autocomplete="street-address" required></textarea></label>
+                            <label>City<input name="city" type="text" autocomplete="address-level2" required></label>
+                            <label>Postal code<input name="postal_code" type="text" autocomplete="postal-code" required></label>
+                        </div>
+                        <fieldset class="payment-options">
+                            <legend>Payment method</legend>
+                            <label><input type="radio" name="payment_method" value="cod" checked> Cash on Delivery (COD)</label>
+                            <label><input type="radio" name="payment_method" value="bank"> Bank Transfer</label>
+                            <label><input type="radio" name="payment_method" value="easypaisa"> Easypaisa</label>
+                            <label><input type="radio" name="payment_method" value="jazzcash"> JazzCash</label>
+                        </fieldset>
+                        <p class="payment-note" id="payment-note">Cash on Delivery selected. This frontend demo does not submit an order.</p>
+                        <button class="button button-pink" type="submit">Preview checkout</button>
+                        <p class="form-feedback" id="checkout-feedback" aria-live="polite"></p>
+                    </form>
+                    <aside class="order-summary">
+                        <h2>Order summary</h2>
+                        <ul id="checkout-summary"></ul>
+                        <p><span>Subtotal</span><strong id="checkout-subtotal">Rs. 0</strong></p>
+                        <p><span>Estimated delivery</span><strong id="checkout-shipping">Rs. 0</strong></p>
+                        <p class="summary-total"><span>Estimated total</span><strong id="checkout-total">Rs. 0</strong></p>
+                        <p class="demo-note">Demo shipping estimate only. A free-delivery threshold and payment settings are not connected to live store data.</p>
+                        <a class="back-link" href="cart.html">&larr; Return to bag</a>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div data-site-footer></div>
+    <script src="site.js"></script>
+    <script src="pages.js"></script>
+</body>
+</html>
